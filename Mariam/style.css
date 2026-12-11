@@ -1,0 +1,91 @@
+/* Car Culture - Mariam */
+/* 1. General design */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background-color: #101114;
+    color: #f5f3ed;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+img { width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, p { margin-top: 0; }
+h1 { font-size: 52px; line-height: 1.15; }
+h2 { font-size: 32px; }
+h3 { font-size: 22px; }
+p { color: #b8bac1; }
+.container { width: 90%; max-width: 1180px; margin: auto; }
+.eyebrow, .tag {
+    color: #e2bd77;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* 2. Header and navigation */
+.site-header { background-color: #111215; border-bottom: 1px solid #303239; }
+.nav-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 22px 0;
+}
+.logo { font-size: 23px; font-weight: bold; }
+.logo span, .site-footer span { color: #e2bd77; }
+.logo small { display: block; font-size: 9px; color: #b8bac1; }
+nav { display: flex; flex-wrap: wrap; gap: 20px; }
+nav a { color: #b8bac1; font-size: 14px; padding: 8px 0; }
+nav a:hover, nav a.active { color: #e2bd77; border-bottom: 2px solid #e2bd77; }
+
+/* 3. Page headings and content */
+.page-intro { padding: 60px 0 25px; border-bottom: 1px solid #303239; }
+.page-intro p { max-width: 700px; }
+.section { padding: 40px 0; }
+
+/* Comparison table */
+.table-wrap { overflow-x: auto; background-color: #191b20; }
+table { width: 100%; min-width: 600px; border-collapse: collapse; text-align: left; }
+caption { text-align: left; font-weight: bold; padding: 20px; }
+th, td { padding: 15px; border: 1px solid #303239; }
+thead { background-color: #27262a; color: #e2bd77; }
+tbody th { font-weight: normal; }
+td { color: #b8bac1; }
+.small-note { font-size: 14px; margin-top: 12px; }
+
+/* About page and team cards */
+.info-grid, .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+}
+.info-grid { margin-top: 28px; }
+.three { grid-template-columns: 1fr 1fr 1fr; }
+.info-card {
+    background-color: #191b20;
+    border: 1px solid #303239;
+    border-radius: 10px;
+    padding: 22px;
+}
+.about-image { border-radius: 10px; }
+.team-title { margin-top: 40px; }
+
+/* Footer */
+.site-footer {
+    background-color: #0d0e11;
+    border-top: 1px solid #303239;
+    padding: 30px 0;
+    margin-top: 25px;
+}
+.footer-inner p { font-size: 13px; margin: 5px 0; }
+
+/* Smaller screens */
+@media (max-width: 800px) {
+    .nav-wrap { flex-direction: column; align-items: flex-start; }
+    h1 { font-size: 38px; }
+    nav { gap: 14px; }
+    .section { padding: 25px 0; }
+    .info-grid, .about-grid, .three { grid-template-columns: 1fr; }
+}
